@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Skills — Athem Ventures</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="wrap"><header><p class="eyebrow">ATHEM VENTURES</p><h1>Skills</h1><p class="lede">Installed Hermes agent skills for this machine.</p></header>
+<section class="card"><h2>short-form-video</h2>
+<p>Make the viral "watch this job install itself" reel for any trade or local business. Give it job photos in order (or one photo and a list of steps). It animates every pair of photos with a start frame + end frame video model, so the parts move into place by themselves, stitches them with no gaps, adds the "How to install" hook box and free music, and exports a 1080x1920 reel. It prices every model first and tells you the cost before it spends anything.</p>
+<div class="meta"><span class="tag">Creative</span><span>video, reel, short-form, social-media</span></div>
+<p><strong>Backend:</strong> Local MiniMax H3 ComfyUI server on 127.0.0.1:8188 (default). Cloud fallback: Higgsfield MCP/CLI or VidLab API key.</p>
+<p><strong>Cost:</strong> Free locally (time only, ~12 min per clip on M5 Ultra). ~$1.50-$2.50 per reel on cloud.</p>
+<p><strong>Location:</strong> <code>~/.hermes/skills/creative/short-form-video/</code></p>
+<p><strong>Scripts:</strong> <code>h3gen.py</code> (local H3), <code>cost.py</code> (pricing), <code>prep.py</code> (real photos), <code>gen.py</code> (cloud), <code>zoom.py</code> (close-ups), <code>check.py</code> (clip QA), <code>stitch.py</code> (final reel), <code>hook.py</code> (hook box), <code>music.py</code> (music bed), <code>side_by_side.py</code> (comparison), <code>sheet.py</code> (image sheets).</p>
+<p><strong>Example:</strong> <code>examples/tv-mount/</code> — mounting a 65" TV with an in-wall power kit. 8 step photos, 7 clips, $1.80 on cloud.</p>
+</section>
+<footer>Maintained for Athem Ventures · <a href="index.html">Back to Installed</a></footer>
+</main></body></html>
